@@ -20,7 +20,7 @@ LIBS         := -lcusparse
 all: dense2sparse_blockedell_example
 
 dense2sparse_blockedell_example: dense2sparse_blockedell_example.c
-	nvcc $(INC) dense2sparse_blockedell_example.c
+	nvcc $(INC) dense2sparse_blockedell_example.c \
 	         -o dense2sparse_blockedell_example $(LIBS)
 
 clean:
